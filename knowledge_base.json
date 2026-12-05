@@ -1,0 +1,146 @@
+[
+  {
+    "questions": [
+      "What is Python?",
+      "python kya hai",
+      "पायथन क्या है"
+    ],
+    "answer": {
+      "en": "Python is a high-level, interpreted, general-purpose programming language known for its simple, readable syntax. It is widely used in web development, data science, AI/ML and automation.",
+      "hi": "पायथन एक हाई-लेवल, इंटरप्रेटेड और सामान्य उपयोग की प्रोग्रामिंग भाषा है, जिसकी सिंटैक्स सरल और पढ़ने में आसान है। इसका उपयोग वेब डेवलपमेंट, डेटा साइंस, AI/ML और ऑटोमेशन में होता है।",
+      "hinglish": "Python ek high-level, interpreted programming language hai jiska syntax simple aur easy hota hai. Iska use web development, data science, AI/ML aur automation me hota hai."
+    }
+  },
+  {
+    "questions": [
+      "What is a variable in Python?",
+      "variable kya hota hai",
+      "वेरिएबल क्या है"
+    ],
+    "answer": {
+      "en": "A variable is a name that stores a value in memory. In Python you create one by assigning a value, e.g. x = 10. No type declaration is needed.",
+      "hi": "वेरिएबल एक नाम है जो मेमोरी में कोई वैल्यू स्टोर करता है। पायथन में वैल्यू assign करके बनाते हैं, जैसे x = 10। टाइप बताने की ज़रूरत नहीं होती।",
+      "hinglish": "Variable ek naam hota hai jo memory me value store karta hai. Python me value assign karke banate hain, jaise x = 10. Type batane ki zarurat nahi hoti."
+    }
+  },
+  {
+    "questions": [
+      "What is a list in Python?",
+      "list kya hota hai",
+      "लिस्ट क्या है"
+    ],
+    "answer": {
+      "en": "A list is an ordered, mutable collection of items written in square brackets, e.g. [1, 2, 3]. You can add, remove and change elements.",
+      "hi": "लिस्ट आइटम्स का क्रमबद्ध और बदलने योग्य (mutable) संग्रह है, जो चौकोर कोष्ठक में लिखी जाती है, जैसे [1, 2, 3]। इसमें तत्व जोड़े, हटाए और बदले जा सकते हैं।",
+      "hinglish": "List items ka ordered aur mutable collection hai jo square brackets me likhte hain, jaise [1, 2, 3]. Isme elements add, remove aur change kar sakte hain."
+    }
+  },
+  {
+    "questions": [
+      "What is a tuple in Python?",
+      "tuple kya hota hai",
+      "टपल क्या है"
+    ],
+    "answer": {
+      "en": "A tuple is an ordered, immutable collection written in round brackets, e.g. (1, 2, 3). Once created, its elements cannot be changed.",
+      "hi": "टपल क्रमबद्ध और न बदलने योग्य (immutable) संग्रह है, जो गोल कोष्ठक में लिखा जाता है, जैसे (1, 2, 3)। बनने के बाद इसके तत्व बदले नहीं जा सकते।",
+      "hinglish": "Tuple ordered aur immutable collection hai jo round brackets me likhte hain, jaise (1, 2, 3). Ek baar ban jaye to elements change nahi hote."
+    }
+  },
+  {
+    "questions": [
+      "What is the difference between list and tuple?",
+      "list aur tuple me kya difference hai",
+      "लिस्ट और टपल में क्या अंतर है"
+    ],
+    "answer": {
+      "en": "Lists are mutable (can be changed) and use [], tuples are immutable (cannot be changed) and use (). Tuples are slightly faster and can be used as dictionary keys.",
+      "hi": "लिस्ट mutable होती है (बदल सकते हैं) और [] में लिखी जाती है, जबकि टपल immutable होता है (बदल नहीं सकते) और () में लिखा जाता है। टपल थोड़ा तेज़ होता है और डिक्शनरी की key बन सकता है।",
+      "hinglish": "List mutable hoti hai (change kar sakte hain) aur [] me likhte hain, tuple immutable hota hai (change nahi hota) aur () me likhte hain. Tuple thoda fast hota hai aur dictionary key ban sakta hai."
+    }
+  },
+  {
+    "questions": [
+      "What is a dictionary in Python?",
+      "dictionary kya hoti hai",
+      "डिक्शनरी क्या है"
+    ],
+    "answer": {
+      "en": "A dictionary stores data as key-value pairs inside curly braces, e.g. {'name': 'Ravi', 'age': 20}. Keys must be unique and immutable.",
+      "hi": "डिक्शनरी डेटा को key-value जोड़ों में curly braces के अंदर रखती है, जैसे {'name': 'Ravi', 'age': 20}। Keys यूनिक और immutable होनी चाहिए।",
+      "hinglish": "Dictionary data ko key-value pairs me curly braces ke andar store karti hai, jaise {'name': 'Ravi', 'age': 20}. Keys unique aur immutable honi chahiye."
+    }
+  },
+  {
+    "questions": [
+      "What is a function in Python?",
+      "function kya hota hai",
+      "फंक्शन क्या है"
+    ],
+    "answer": {
+      "en": "A function is a reusable block of code defined with the def keyword, e.g. def add(a, b): return a + b. It runs only when called.",
+      "hi": "फंक्शन कोड का दोबारा उपयोग होने वाला ब्लॉक है, जिसे def कीवर्ड से बनाते हैं, जैसे def add(a, b): return a + b। यह केवल call करने पर चलता है।",
+      "hinglish": "Function code ka reusable block hai jo def keyword se banate hain, jaise def add(a, b): return a + b. Ye sirf call karne par chalta hai."
+    }
+  },
+  {
+    "questions": [
+      "What is a for loop in Python?",
+      "for loop kya hota hai",
+      "फॉर लूप क्या है"
+    ],
+    "answer": {
+      "en": "A for loop iterates over a sequence such as a list, string or range, e.g. for i in range(5): print(i).",
+      "hi": "for लूप किसी सीक्वेंस (लिस्ट, स्ट्रिंग या range) के हर तत्व पर बारी-बारी से चलता है, जैसे for i in range(5): print(i)।",
+      "hinglish": "For loop kisi sequence (list, string ya range) ke har element pe baari-baari se chalta hai, jaise for i in range(5): print(i)."
+    }
+  },
+  {
+    "questions": [
+      "What is a while loop in Python?",
+      "while loop kya hota hai",
+      "वाइल लूप क्या है"
+    ],
+    "answer": {
+      "en": "A while loop keeps running its block as long as a condition is True, e.g. while x < 5: x += 1.",
+      "hi": "while लूप तब तक चलता रहता है जब तक शर्त (condition) True रहती है, जैसे while x < 5: x += 1।",
+      "hinglish": "While loop tab tak chalta rehta hai jab tak condition True ho, jaise while x < 5: x += 1."
+    }
+  },
+  {
+    "questions": [
+      "What is a class in Python?",
+      "class kya hoti hai",
+      "क्लास क्या है"
+    ],
+    "answer": {
+      "en": "A class is a blueprint for creating objects. It is defined with the class keyword and can hold attributes (data) and methods (functions).",
+      "hi": "क्लास ऑब्जेक्ट्स बनाने का ब्लूप्रिंट है। इसे class कीवर्ड से बनाते हैं और इसमें attributes (डेटा) और methods (फंक्शन) हो सकते हैं।",
+      "hinglish": "Class objects banane ka blueprint hai. Ise class keyword se banate hain aur isme attributes (data) aur methods (functions) hote hain."
+    }
+  },
+  {
+    "questions": [
+      "How do you handle errors in Python?",
+      "error handling kaise karte hain",
+      "पायथन में एरर हैंडल कैसे करें"
+    ],
+    "answer": {
+      "en": "Use try-except blocks. Code that may fail goes in try, and the error is handled in except. The optional finally block always runs at the end.",
+      "hi": "try-except ब्लॉक का उपयोग करें। जिस कोड में error आ सकता है वह try में रखें और error को except में संभालें। finally ब्लॉक हमेशा अंत में चलता है।",
+      "hinglish": "try-except block use karte hain. Jo code fail ho sakta hai wo try me daalte hain aur error except me handle karte hain. finally block hamesha end me chalta hai."
+    }
+  },
+  {
+    "questions": [
+      "What is if else in Python?",
+      "if else kya hota hai",
+      "इफ एल्स क्या है"
+    ],
+    "answer": {
+      "en": "if-else is used for decision making. The if block runs when a condition is True, otherwise the else block runs. Use elif for extra conditions.",
+      "hi": "if-else निर्णय लेने के लिए होता है। शर्त True होने पर if ब्लॉक चलता है, नहीं तो else ब्लॉक। अतिरिक्त शर्तों के लिए elif का उपयोग करें।",
+      "hinglish": "if-else decision lene ke liye hota hai. Condition True ho to if block chalta hai, warna else block. Extra conditions ke liye elif use karte hain."
+    }
+  }
+]
